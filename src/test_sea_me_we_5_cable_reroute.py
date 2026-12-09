@@ -46,7 +46,7 @@ from matplotlib.patches import Patch, Rectangle
 # Define the incident time range
 U: timezone = dt.UTC
 ts = lambda *a: int(dt.datetime(*a, tzinfo=U).timestamp())  # Convert to Unix timestamp
-START, STOP = ts(2026, 11, 14), ts(2026, 11, 23)
+START, STOP = ts(2026, 10, 28), ts(2026, 12, 3)
 EVENT = ts(2026, 11, 18, 13)
 
 # Traceroute measurements of the anchoring mesh, one per Pakistani anchor
